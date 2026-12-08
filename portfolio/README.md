@@ -5,8 +5,8 @@
 1. Import the repository into Vercel.
 2. Set **Root Directory** to `portfolio`.
 3. Use the Vite defaults: build command `npm run build` and output directory `dist`.
-4. Add the `VITE_API_URL` environment variable in the Vercel project settings. Set it to your Render web service URL with `/api` appended (for example, `https://your-service.onrender.com/api`). Do not add a trailing slash.
-5. Deploy or redeploy the project after setting the environment variable.
+4. The production API URL is set in `.env.production` to `https://gitahidave-portfolio.onrender.com/api`. If setting `VITE_API_URL` in Vercel, use the same value and redeploy after changing it.
+5. Deploy or redeploy the project after committing the changes. If you override `VITE_API_URL` in Vercel, redeploy after changing it.
 
 The Express API in `../server` runs separately on Render. In the Render service's environment settings, set `CLIENT_URL` to the frontend's Vercel origin so the browser can access the API. For Vercel preview deployments, configure `CLIENT_URL` for the preview origin too, or use a stable custom domain.
 

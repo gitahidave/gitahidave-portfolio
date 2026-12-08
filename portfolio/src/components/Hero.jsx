@@ -11,7 +11,7 @@ export default function Hero() {
         <img
           src={daveImage}
           alt="David"
-          className="w-full h-full object-cover opacity-20 grayscale transition duration-700 hover:grayscale-0"
+          className="w-full h-full object-cover opacity-20 grayscale transition duration-700 hover:opacity-60 hover:grayscale-0"
           style={{
             maskImage: 'linear-gradient(to left, black 20%, transparent 100%)',
             WebkitMaskImage:
